@@ -1,16 +1,14 @@
-## Hi there 👋
+Hello 👋 I'm Jan - Backend developer with experience in **PHP**, **Java**, **Javascript** and **Golang**.
 
-<!--
-**necrojan/necrojan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently fighting burnout — recharging at 12,000 RPM on my ZX-4RR at the track.
 
-Here are some ideas to get you started:
+🔧 Tech stack:
+- PHP / Laravel
+- Java / Springboot
+- Golang / Fiber
+- Javascript / Node / VueJS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Reach me at:
+- 📫 Email: **jan.dev1125@gmail.com**
+- 💼 LinkedIn: [Profile](https://www.linkedin.com/in/yourprofile)
+
